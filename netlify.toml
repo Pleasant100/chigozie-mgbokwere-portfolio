@@ -1,0 +1,6 @@
+# Static site: a single self-contained HTML page, no framework, package manager
+# or dependencies. The page isn't named index.html, so the build copies it to
+# dist/index.html, which Netlify serves at the site root.
+[build]
+  command = 'mkdir -p dist && cp "Chigozie Mgbokwere _ Data Analyst Portfolio.html" dist/index.html'
+  publish = "dist"
